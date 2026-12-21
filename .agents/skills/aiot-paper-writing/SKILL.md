@@ -39,7 +39,7 @@ Produce publication-grade English AIoT academic manuscripts (or individual secti
 
 2. **Enforce Non-Negotiable Hard Rules**
 
-   Apply these four hard rules across every section without exception:
+   Apply these five hard rules across every section without exception:
 
    * **Rule 1 - Objective Passive / Third-Person Voice**: Use passive voice and objective third-person subjects (`the proposed system`, `this research`, `this paper`, `the model`, `experimental results`). Never use first-person pronouns (`we`, `I`, `us`, `our`, `my`). Reason: maintains formal, objective engineering tone expected in IEEE system papers.
 
@@ -55,7 +55,9 @@ Produce publication-grade English AIoT academic manuscripts (or individual secti
      * **Single-blind review**: Explicitly cite the prior conference paper and clearly enumerate the incremental contributions achieved **after** the conference version (especially in the Introduction contribution list, e.g., `Building upon the preliminary work in [X], specific contributions after [X] are summarized as follows:`). Reference unchanged baseline modules concisely and focus depth and visual emphasis on the new extensions.
      * **Double-blind review**: Never mention or imply authorship of the prior conference paper inside the manuscript (do not reveal the extension relationship in the paper text if prohibited by the venue's anonymization policy). Disclose the prior conference paper and incremental differences solely through the journal's designated confidential submission channel (e.g., cover letter, submission form, or anonymized supplementary file) according to the journal's official instructions.
 
-   * **Rule 4 - Final Full-Manuscript Logical Consistency Check**: Never treat a multi-section draft as finished until running Step 5 (end-to-end logical self-consistency verification).
+   * **Rule 4 - No Defensive or Over-Hedged LLM Writing**: Avoid defensive, self-undermining phrasing typical of language models. Do not weaken evidence-backed results with excessive hedges (`may`, `might`, `could potentially`, `appears to suggest`, `to some extent`), pre-emptive apologies (`admittedly`, `while not without limitations`, `it should be noted that`, `one possible concern is`), or hollow AI filler (`delve into`, `it is important to note that`, `pivotal`, `comprehensive landscape`). State empirically verified findings directly and confidently (`achieves`, `demonstrates`, `confirms`, `reduces`, `maintains`). When scoping accuracy or applicability, state exact tested operating bounds and conditions instead of vague disclaimers, and present engineering trade-offs or future extensions constructively.
+
+   * **Rule 5 - Final Full-Manuscript Logical Consistency Check**: Never treat a multi-section draft as finished until running Step 5 (end-to-end logical self-consistency verification).
 
 3. **Apply Core Writing Standards and Sentence Rhythm**
 
@@ -66,6 +68,13 @@ Produce publication-grade English AIoT academic manuscripts (or individual secti
    * **Constraint-Driven Inevitability**: Derive design choices causally from real-world constraints (cost, power, memory/thermal limits, RF/bandwidth regulations, environmental noise) and eliminate alternatives step by step so every component choice feels justified.
 
    * **Venue Alignment**: Mirror the priorities and vocabulary of the target journal (e.g., regulatory compliance, network capacity, and low-power endurance for IoT networking journals; affordability, accessibility, on-device efficiency, and user experience for consumer-electronics journals).
+
+   * **Explicit Impact Articulation**: Clearly surface and articulate the paper's broader engineering, practical, economic, or societal impact rather than stopping at isolated technical metrics. Thread impact deliberately across four anchor points:
+
+     * **Abstract**: Close with the concrete real-world deployment or user-level impact unlocked by the system.
+     * **Introduction**: Show why solving the defined problem matters at scale and what practical barrier the proposed solution removes.
+     * **Evaluation**: Translate headline metrics into operational meaning (e.g., lower hardware cost, longer unattended endurance, higher usability, or reliable field decision-making).
+     * **Conclusion**: Synthesize real-world adoption value, cross-scenario generalizability, and full-circle alignment with the opening motivation.
 
    * **Sentence Rhythm Control**:
 
@@ -91,7 +100,7 @@ Produce publication-grade English AIoT academic manuscripts (or individual secti
    >
    > * **Part 1 - Problem (<= 1/3)**: State the macro trend/need and the unresolved pain point concisely.
    > * **Part 2 - Method (~1/3)**: Introduce the proposed AIoT system layers (edge/hardware, communication, AI/algorithm) and key technical mechanism.
-   > * **Part 3 - Results & Impact (~1/3)**: Report 2-3 headline quantitative metrics and the practical real-world value.
+   > * **Part 3 - Results & Impact (~1/3)**: Report 2-3 headline quantitative metrics and clearly state the practical real-world or domain impact unlocked by the system.
 
    > **I. Introduction (~10%-12%)**
    >
@@ -101,7 +110,7 @@ Produce publication-grade English AIoT academic manuscripts (or individual secti
    > 2. Existing limitations and barriers showing the problem remains unsolved.
    > 3. Technological opportunity and systematic elimination of unsuitable alternatives (optionally backed by a technology comparison table).
    > 4. Precise problem definition and core technical bottlenecks.
-   > 5. Proposed system overview and **4-5 numbered contributions** progressing from complete system/deployment -> core algorithm/protocol -> key quantitative/robustness results -> end-to-end field validation. (If extending a conference paper under **single-blind** review, explicitly declare contributions after `[X]` here; under **double-blind** review, keep the manuscript anonymous and follow the journal's official extension policy.)
+   > 5. Proposed system overview, practical significance, and **4-5 numbered contributions** progressing from complete system/deployment -> core algorithm/protocol -> key quantitative/robustness results -> end-to-end field validation and real-world impact. (If extending a conference paper under **single-blind** review, explicitly declare contributions after `[X]` here; under **double-blind** review, keep the manuscript anonymous and follow the journal's official extension policy.)
 
    > **II. Related Work (~7%-8%)**
    >
@@ -131,7 +140,7 @@ Produce publication-grade English AIoT academic manuscripts (or individual secti
    > 3. **Tier 3 - End-to-End Real-World Field Validation**: Verify complete hardware-software system accuracy, latency, communication, or endurance in real outdoor/operational environments, cross-validating analytical predictions against measured field data where applicable.
    > 4. **Tier 4 - Comprehensive Function & Application Value**: Demonstrate downstream tasks, visualization, alerts, or measurable end-user improvement.
    >
-   > Write result-analysis paragraphs using `Pointer -> Quantitative Comparison -> Causal Mechanism / Honest Trade-off -> Takeaway`. Explain physical or algorithmic causes behind performance variations rather than merely reading numbers off tables.
+   > Write result-analysis paragraphs using `Pointer -> Quantitative Comparison -> Causal Mechanism / Honest Trade-off -> Practical Impact / Takeaway`. Explain physical or algorithmic causes behind performance variations and articulate what the numbers mean for real-world deployment rather than merely reading numbers off tables.
 
    > **VI. Conclusion (~3%-6%)**
    >
@@ -151,7 +160,7 @@ Produce publication-grade English AIoT academic manuscripts (or individual secti
 
    * **Extension Alignment (if applicable)**: Every incremental contribution claimed after the prior conference paper is substantiated in the body and experiments, complies with the target journal's specific conference-to-journal policy, and preserves strict anonymity if the journal uses double-blind review.
 
-   * **Voice and Format Audit**: Zero first-person pronouns (`we`, `I`, `us`, `our`), clear topic sentences, balanced sentence rhythm, and compliant reference quality standards.
+   * **Voice, Tone, Impact, and Format Audit**: Zero first-person pronouns (`we`, `I`, `us`, `our`), zero defensive over-hedging or hollow AI filler, clear topic sentences, balanced sentence rhythm, explicit impact articulation across Abstract/Intro/Evaluation/Conclusion, and compliant reference quality standards.
 
 ## Gotchas
 
@@ -166,5 +175,9 @@ Produce publication-grade English AIoT academic manuscripts (or individual secti
 * **Do not skip the bottom-up experimental order**: Always prove underlying algorithmic/theoretical feasibility against baselines before scaling to full-system and downstream application claims.
 
 * **Never break double-blind anonymity**: When extending a conference paper to a double-blind journal, never disclose the conference-to-journal authorship link in the manuscript text; always verify the target journal's exact conference-to-journal extension policy first.
+
+* **Never use defensive LLM writing**: Do not dilute solid, evidence-backed claims with `might / potentially / appears to`, pre-emptive apologies (`admittedly / while not without limitations`), or AI clichés (`delve into / it is important to note that`). Anchor claims with exact tested conditions instead of vague disclaimers.
+
+* **Do not leave paper impact implicit**: Always connect quantitative achievements back to concrete engineering, deployment, user, or societal impact across Abstract, Introduction, Evaluation, and Conclusion.
 
 * **Do not output unrequested fluff**: When drafting requested paper text, deliver clean, publication-ready academic prose directly matching the target section and venue tone.
