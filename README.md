@@ -5,7 +5,10 @@ Draft, structure, and refine English academic papers in the AIoT domain (embedde
 ## Layout
 
 ```
-.agents/skills/aiot-paper-writing/SKILL.md
+.agents/skills/aiot-paper-writing/
+├── SKILL.md
+└── references/
+    └── style-examples.md
 ```
 
 Place this folder inside a project so the agent can load the skill when writing, outlining, polishing, reviewing, or extending an AIoT paper.
@@ -19,7 +22,9 @@ your-project/
 └── .agents/
     └── skills/
         └── aiot-paper-writing/
-            └── SKILL.md
+            ├── SKILL.md
+            └── references/
+                └── style-examples.md
 ```
 
 The skill applies when drafting a full manuscript, a single section (Abstract, Introduction, Related Work, System Architecture, Methodology, Evaluation, or Conclusion), or a conference-to-journal extension.
